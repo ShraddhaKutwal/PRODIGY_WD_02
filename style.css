@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a18cd1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+h1 { font-size: 2.5rem; margin-bottom: 20px; }
+
+.player-inputs input {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  margin-right: 5px;
+}
+.player-inputs button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(45deg, #a18cd1, #fbc2eb);
+  color: white;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 15px;
+  justify-content: center;
+  margin: 20px 0;
+}
+.cell {
+  width: 100px;
+  height: 100px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 15px;
+  font-size: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.2s, background 0.3s;
+}
+.cell:hover {
+  background: rgba(255,255,255,0.5);
+  transform: scale(1.1);
+}
+
+.controls button {
+  padding: 10px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background: linear-gradient(45deg, #a18cd1, #fbc2eb);
+  color: white;
+}
+
+.celebration {
+  position: fixed;
+  top:0; left:0;
+  width: 100%; height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 2rem;
+  color: white;
+}
+.gift {
+  font-size: 5rem;
+  animation: jump 1s ease infinite;
+  margin-bottom: 10px;
+}
+@keyframes jump {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+}
